@@ -1,0 +1,49 @@
+site_name: 段杰的开源技术文档站
+site_description: 《开源软件开发》实验七 —— 使用 MkDocs 与 GitHub Actions 自动部署静态文档
+site_author: 段杰
+site_url: https://elenjager.github.io/my-docs/
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 指南: guide.md
+  - API 参考: api.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+copyright: 长沙工业学院 软件工程学院 · 计算机科学与技术24计科8班 段杰
